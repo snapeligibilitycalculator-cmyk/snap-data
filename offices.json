@@ -1,0 +1,1023 @@
+{
+  "AL": [
+    {
+      "name": "Jefferson County Department of Human Resources",
+      "address": "2001 12th Ave N, Birmingham, AL 35234",
+      "phone": "(205) 423-4900",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Mobile County Department of Human Resources",
+      "address": "3100 Cottage Hill Rd, Mobile, AL 36606",
+      "phone": "(251) 450-3300",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Madison County Department of Human Resources",
+      "address": "2000 Drake Ave SW, Huntsville, AL 35801",
+      "phone": "(256) 551-1700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "AK": [
+    {
+      "name": "Anchorage Division of Public Assistance",
+      "address": "400 Gambell St, Anchorage, AK 99501",
+      "phone": "(907) 269-6529",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Fairbanks Division of Public Assistance",
+      "address": "751 Old Richardson Hwy, Fairbanks, AK 99701",
+      "phone": "(907) 451-2650",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Juneau Division of Public Assistance",
+      "address": "10002 Glacier Hwy Ste 100, Juneau, AK 99801",
+      "phone": "(907) 465-3347",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "AZ": [
+    {
+      "name": "Phoenix DES Family Assistance Administration",
+      "address": "1789 W Jefferson St, Phoenix, AZ 85007",
+      "phone": "(602) 542-9935",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    },
+    {
+      "name": "Tucson DES Benefits Delivery Center",
+      "address": "4635 S 33rd Pl, Tucson, AZ 85713",
+      "phone": "(520) 791-2550",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    },
+    {
+      "name": "Mesa DES Family Assistance Office",
+      "address": "300 E University Dr, Mesa, AZ 85201",
+      "phone": "(480) 654-5100",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    }
+  ],
+  "AR": [
+    {
+      "name": "Pulaski County DHS Office",
+      "address": "700 Main St, Little Rock, AR 72201",
+      "phone": "(501) 682-8375",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Benton County DHS Office",
+      "address": "1600 SE Walton Blvd, Bentonville, AR 72712",
+      "phone": "(479) 271-1000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Garland County DHS Office",
+      "address": "206 Prell St, Hot Springs, AR 71901",
+      "phone": "(501) 623-9000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "CA": [
+    {
+      "name": "Los Angeles County DPSS Figueroa Office",
+      "address": "3333 S Figueroa St, Los Angeles, CA 90007",
+      "phone": "(866) 613-3777",
+      "hours": "Mon-Fri 7:30 AM - 4:30 PM"
+    },
+    {
+      "name": "San Diego County HHS Benefit Services",
+      "address": "3851 Rosecrans St, San Diego, CA 92110",
+      "phone": "(619) 338-3500",
+      "hours": "Mon-Fri 7:00 AM - 5:00 PM"
+    },
+    {
+      "name": "San Francisco HSA CalFresh Office",
+      "address": "1235 Mission St, San Francisco, CA 94103",
+      "phone": "(415) 557-5000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "CO": [
+    {
+      "name": "Denver County Human Services SNAP Office",
+      "address": "1200 Federal Blvd, Denver, CO 80204",
+      "phone": "(720) 944-3666",
+      "hours": "Mon-Fri 7:30 AM - 4:30 PM"
+    },
+    {
+      "name": "El Paso County Department of Human Services",
+      "address": "105 N Spruce St, Colorado Springs, CO 80905",
+      "phone": "(719) 444-5000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Jefferson County Human Services",
+      "address": "900 Jefferson County Pkwy, Golden, CO 80401",
+      "phone": "(303) 271-4900",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "CT": [
+    {
+      "name": "Hartford DSS Regional Office",
+      "address": "25 Sigourney St, Hartford, CT 06106",
+      "phone": "(860) 424-5000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "New Haven DSS Regional Office",
+      "address": "150 Court St, New Haven, CT 06510",
+      "phone": "(203) 974-2000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Bridgeport DSS Regional Office",
+      "address": "1 Promotional Plaza, Bridgeport, CT 06604",
+      "phone": "(203) 551-2700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "DE": [
+    {
+      "name": "Wilmington DSS Office",
+      "address": "1901 N DuPont Hwy, New Castle, DE 19720",
+      "phone": "(302) 255-9500",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Dover DSS Office",
+      "address": "400 N DuPont Hwy, Dover, DE 19901",
+      "phone": "(302) 857-7400",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Georgetown DSS Office",
+      "address": "546 S Bedford St, Georgetown, DE 19947",
+      "phone": "(302) 855-2800",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "FL": [
+    {
+      "name": "Miami-Dade DCF South Office",
+      "address": "401 NW 2nd Ave, Miami, FL 33128",
+      "phone": "(786) 257-2000",
+      "hours": "Mon-Fri 7:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Broward County DCF Office",
+      "address": "5300 Margate Blvd, Margate, FL 33063",
+      "phone": "(954) 979-5000",
+      "hours": "Mon-Fri 7:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Hillsborough County DCF ACCESS Office",
+      "address": "9393 N Florida Ave, Tampa, FL 33612",
+      "phone": "(813) 558-5500",
+      "hours": "Mon-Fri 7:30 AM - 5:00 PM"
+    }
+  ],
+  "GA": [
+    {
+      "name": "Fulton County DFCS Office",
+      "address": "285 Peachtree Center Ave NE, Atlanta, GA 30303",
+      "phone": "(404) 206-5400",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Gwinnett County DFCS Office",
+      "address": "735 N Church St, Lawrenceville, GA 30046",
+      "phone": "(678) 407-2500",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Cobb County DFCS Office",
+      "address": "1738 County Services Pkwy, Marietta, GA 30008",
+      "phone": "(678) 581-6500",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "HI": [
+    {
+      "name": "Honolulu DHS Benefits, Employment & Support Services",
+      "address": "820 Mililani St Ste 606, Honolulu, HI 96813",
+      "phone": "(808) 586-5230",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    },
+    {
+      "name": "Kapolei DHS SNAP Office",
+      "address": "601 Kamokila Blvd Ste 555, Kapolei, HI 96707",
+      "phone": "(808) 692-8420",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    },
+    {
+      "name": "Hilo DHS Benefits Office",
+      "address": "1990 Kinoole St Ste 101, Hilo, HI 96720",
+      "phone": "(808) 933-0339",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    }
+  ],
+  "ID": [
+    {
+      "name": "Boise Region 4 Health and Welfare Office",
+      "address": "1720 Westgate Dr, Boise, ID 83704",
+      "phone": "(208) 334-5500",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Nampa Health and Welfare Office",
+      "address": "1103 W Front St, Meridian, ID 83642",
+      "phone": "(208) 334-6600",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Idaho Falls Health and Welfare Office",
+      "address": "150 Shoup Ave Ste 18, Idaho Falls, ID 83402",
+      "phone": "(208) 528-5700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "IL": [
+    {
+      "name": "Chicago DHS Englewood Office",
+      "address": "6800 S Wentworth Ave, Chicago, IL 60621",
+      "phone": "(312) 793-2060",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Chicago DHS Uptown Office",
+      "address": "4645 N Sheridan Rd, Chicago, IL 60640",
+      "phone": "(312) 793-4682",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Cook County DHS Suburban Office",
+      "address": "600 W Jackson Blvd, Chicago, IL 60661",
+      "phone": "(312) 793-3500",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    }
+  ],
+  "IN": [
+    {
+      "name": "Marion County DFR Office Indianapolis",
+      "address": "2102 N Alabama St, Indianapolis, IN 46202",
+      "phone": "(800) 403-0864",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Lake County DFR Office Hammond",
+      "address": "6000 Hohman Ave, Hammond, IN 46320",
+      "phone": "(219) 933-8200",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Allen County DFR Office Fort Wayne",
+      "address": "2927 Lake Ave, Fort Wayne, IN 46805",
+      "phone": "(260) 426-3080",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "IA": [
+    {
+      "name": "Polk County DHS Office Des Moines",
+      "address": "1624 E 9th St, Des Moines, IA 50316",
+      "phone": "(515) 281-5700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Linn County DHS Office Cedar Rapids",
+      "address": "1725 E 9th St, Des Moines, IA 50316",
+      "phone": "(319) 398-3500",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Scott County DHS Office Davenport",
+      "address": "428 Western Ave, Davenport, IA 52801",
+      "phone": "(563) 326-8980",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "KS": [
+    {
+      "name": "Sedgwick County DCF Wichita Office",
+      "address": "2020 S Hydraulic St, Wichita, KS 67211",
+      "phone": "(316) 337-6900",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Johnson County DCF Overland Park Office",
+      "address": "8600 W 95th St, Overland Park, KS 66212",
+      "phone": "(913) 826-6800",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Douglas County DCF Lawrence Office",
+      "address": "2021 Iowa St, Lawrence, KS 66046",
+      "phone": "(785) 842-5560",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "KY": [
+    {
+      "name": "Jefferson County DCBS Louisville Office",
+      "address": "275 E Main St, Frankfort, KY 40621",
+      "phone": "(502) 595-4800",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Fayette County DCBS Lexington Office",
+      "address": "200 Professional Park Dr, Lexington, KY 40503",
+      "phone": "(859) 246-2400",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Kenton County DCBS Covington Office",
+      "address": "3600 Dixie Hwy, Erlanger, KY 41018",
+      "phone": "(859) 371-3680",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "LA": [
+    {
+      "name": "Orleans Parish DCFS Office New Orleans",
+      "address": "1450 Poydras St Ste 600, New Orleans, LA 70112",
+      "phone": "(504) 568-6700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Jefferson Parish DCFS Office Metairie",
+      "address": "1855 Ames Blvd, Marrero, LA 70072",
+      "phone": "(504) 340-5100",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "East Baton Rouge Parish DCFS Office",
+      "address": "5424 Airline Hwy, Baton Rouge, LA 70805",
+      "phone": "(225) 925-3700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "ME": [
+    {
+      "name": "Portland DHHS Office",
+      "address": "151 Jetport Blvd, Portland, ME 04102",
+      "phone": "(207) 822-2000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Lewiston DHHS Office",
+      "address": "185 Lancaster St, Portland, ME 04101",
+      "phone": "(207) 783-9141",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Bangor DHHS Office",
+      "address": "396 Griffin Rd, Bangor, ME 04401",
+      "phone": "(207) 941-2700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "MD": [
+    {
+      "name": "Baltimore City DSS Office",
+      "address": "1910 N Broadway, Baltimore, MD 21213",
+      "address2": "25 S Charles St, Baltimore, MD 21201",
+      "phone": "(410) 361-2700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Prince George's County DSS Office",
+      "address": "805 Brightseat Rd, Landover, MD 20785",
+      "phone": "(301) 909-7000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Montgomery County DSS Office",
+      "address": "1301 Piccard Dr, Rockville, MD 20850",
+      "phone": "(240) 777-4850",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "MA": [
+    {
+      "name": "Boston DTA Tremont Street Office",
+      "address": "1010 Harrison Ave, Boston, MA 02119",
+      "phone": "(617) 348-8400",
+      "hours": "Mon-Fri 8:15 AM - 5:00 PM"
+    },
+    {
+      "name": "Worcester DTA Office",
+      "address": "23 Suffolk St, Holyoke, MA 01040",
+      "phone": "(508) 929-2000",
+      "hours": "Mon-Fri 8:15 AM - 5:00 PM"
+    },
+    {
+      "name": "Springfield DTA Office",
+      "address": "1 Monarch Pl, Springfield, MA 01144",
+      "phone": "(413) 452-3500",
+      "hours": "Mon-Fri 8:15 AM - 5:00 PM"
+    }
+  ],
+  "MI": [
+    {
+      "name": "Detroit MDHHS Office East Jefferson",
+      "address": "4423 E Jefferson Ave, Detroit, MI 48215",
+      "phone": "(313) 456-1700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Grand Rapids MDHHS Kent County Office",
+      "address": "415 Franklin St SE, Grand Rapids, MI 49507",
+      "phone": "(616) 247-6000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Warren MDHHS Macomb County Office",
+      "address": "21885 Dunham Rd, Clinton Township, MI 48036",
+      "phone": "(586) 469-5300",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "MN": [
+    {
+      "name": "Hennepin County Human Services Minneapolis",
+      "address": "300 S 6th St, Minneapolis, MN 55487",
+      "phone": "(612) 596-1300",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Ramsey County Human Services St. Paul",
+      "address": "160 E Kellogg Blvd, St. Paul, MN 55101",
+      "phone": "(651) 266-4444",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Dakota County Social Services",
+      "address": "1 Mendota Rd W, West St. Paul, MN 55118",
+      "phone": "(651) 554-5611",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "MS": [
+    {
+      "name": "Hinds County DHS Office Jackson",
+      "address": "930 Highway 80 W, Jackson, MS 39204",
+      "phone": "(601) 359-4500",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Harrison County DHS Office Gulfport",
+      "address": "10373 Three Rivers Rd, Gulfport, MS 39503",
+      "phone": "(228) 865-4000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "DeSoto County DHS Office Hernando",
+      "address": "475 Goodman Rd E, Southaven, MS 38671",
+      "phone": "(662) 349-3533",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "MO": [
+    {
+      "name": "St. Louis City Family Support Division",
+      "address": "1014 Locust St, St. Louis, MO 63101",
+      "phone": "(314) 340-7459",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Kansas City Family Support Division",
+      "address": "3101 Troost Ave, Kansas City, MO 64109",
+      "phone": "(816) 889-2000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "St. Louis County FSD Olivette Office",
+      "address": "3926 Lindell Blvd, St. Louis, MO 63108",
+      "phone": "(314) 877-1700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "MT": [
+    {
+      "name": "Cascade County DPHHS Great Falls Office",
+      "address": "302 3rd St N, Great Falls, MT 59401",
+      "phone": "(406) 454-6950",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Missoula County DPHHS Office",
+      "address": "2687 Palmer St, Missoula, MT 59808",
+      "phone": "(406) 523-4200",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Yellowstone County DPHHS Billings Office",
+      "address": "2100 Broadwater Ave, Billings, MT 59102",
+      "phone": "(406) 657-3000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "NE": [
+    {
+      "name": "Douglas County HHS Omaha Office",
+      "address": "2444 Cuming St, Omaha, NE 68131",
+      "phone": "(402) 444-7000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Lancaster County HHS Lincoln Office",
+      "address": "1144 H St, Lincoln, NE 68508",
+      "phone": "(402) 441-7100",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Sarpy County HHS Papillion Office",
+      "address": "822 Gold Coast Rd, Papillion, NE 68046",
+      "phone": "(402) 595-1240",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "NV": [
+    {
+      "name": "Clark County DWSS Las Vegas Office",
+      "address": "1640 E Flamingo Rd, Las Vegas, NV 89119",
+      "phone": "(702) 486-1646",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    },
+    {
+      "name": "Clark County DWSS North Las Vegas Office",
+      "address": "1399 American Pacific Dr, Henderson, NV 89014",
+      "phone": "(702) 486-0500",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    },
+    {
+      "name": "Washoe County DWSS Reno Office",
+      "address": "4001 S Virginia St, Reno, NV 89502",
+      "phone": "(775) 684-7200",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    }
+  ],
+  "NH": [
+    {
+      "name": "Manchester DHHS District Office",
+      "address": "1039 Elm St, Manchester, NH 03101",
+      "phone": "(603) 668-2330",
+      "hours": "Mon-Fri 8:00 AM - 4:00 PM"
+    },
+    {
+      "name": "Concord DHHS District Office",
+      "address": "64 Old Suncook Rd, Concord, NH 03301",
+      "phone": "(603) 271-9700",
+      "hours": "Mon-Fri 8:00 AM - 4:00 PM"
+    },
+    {
+      "name": "Nashua DHHS District Office",
+      "address": "19 Pillsbury St, Nashua, NH 03060",
+      "phone": "(603) 882-5281",
+      "hours": "Mon-Fri 8:00 AM - 4:00 PM"
+    }
+  ],
+  "NJ": [
+    {
+      "name": "Essex County DSS Newark Office",
+      "address": "50 S Clinton St, East Orange, NJ 07018",
+      "phone": "(973) 395-7740",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Hudson County DSS Jersey City Office",
+      "address": "595 Newark Ave, Jersey City, NJ 07306",
+      "phone": "(201) 369-4500",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Bergen County DSS Hackensack Office",
+      "address": "216 State St, Hackensack, NJ 07601",
+      "phone": "(201) 336-7700",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    }
+  ],
+  "NM": [
+    {
+      "name": "Bernalillo County HSD Albuquerque Office",
+      "address": "301 Hermosa NE, Albuquerque, NM 87108",
+      "phone": "(505) 841-7760",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    },
+    {
+      "name": "Santa Fe County HSD Office",
+      "address": "2900 Rodeo Park Dr E, Santa Fe, NM 87505",
+      "phone": "(505) 476-1500",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    },
+    {
+      "name": "Dona Ana County HSD Las Cruces Office",
+      "address": "1200 W Hadley Ave, Las Cruces, NM 88005",
+      "phone": "(575) 524-6300",
+      "hours": "Mon-Fri 7:30 AM - 5:30 PM"
+    }
+  ],
+  "NY": [
+    {
+      "name": "NYC HRA SNAP Center 120 Wall Street",
+      "address": "120 Wall St, New York, NY 10005",
+      "phone": "(718) 557-1399",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Brooklyn HRA SNAP Center",
+      "address": "275 Bergen St, Brooklyn, NY 11217",
+      "phone": "(718) 557-1399",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Bronx HRA SNAP Center",
+      "address": "1916 Monterey Ave, Bronx, NY 10457",
+      "phone": "(718) 557-1399",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "NC": [
+    {
+      "name": "Mecklenburg County DSS Charlotte",
+      "address": "301 Billingsley Rd, Charlotte, NC 28211",
+      "phone": "(704) 336-3000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Wake County Human Services Raleigh",
+      "address": "220 Swinburne St, Raleigh, NC 27610",
+      "phone": "(919) 212-7000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Guilford County DSS Greensboro",
+      "address": "1203 Maple St, Greensboro, NC 27405",
+      "phone": "(336) 641-3000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "ND": [
+    {
+      "name": "Cass County Social Services Fargo",
+      "address": "1515 6th Ave N, Fargo, ND 58102",
+      "phone": "(701) 241-5700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Burleigh County Social Services Bismarck",
+      "address": "218 E Broadway Ave, Bismarck, ND 58501",
+      "phone": "(701) 222-6700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Grand Forks County Social Services",
+      "address": "151 S 4th St Ste 304, Grand Forks, ND 58201",
+      "phone": "(701) 787-8800",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "OH": [
+    {
+      "name": "Cuyahoga County DJFS Cleveland",
+      "address": "1641 Payne Ave, Cleveland, OH 44114",
+      "phone": "(216) 987-6000",
+      "hours": "Mon-Fri 7:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Franklin County JFS Columbus",
+      "address": "1721 Mound St, Columbus, OH 43223",
+      "phone": "(614) 233-2000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Hamilton County JFS Cincinnati",
+      "address": "222 E Central Pkwy, Cincinnati, OH 45202",
+      "phone": "(513) 946-1000",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "OK": [
+    {
+      "name": "Oklahoma County DHS Oklahoma City",
+      "address": "2400 N Lincoln Blvd, Oklahoma City, OK 73105",
+      "phone": "(405) 522-5050",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Tulsa County DHS Office",
+      "address": "2901 N Mingo Rd, Tulsa, OK 74116",
+      "phone": "(918) 834-4300",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Cleveland County DHS Norman Office",
+      "address": "3030 E Alameda St, Norman, OK 73071",
+      "phone": "(405) 701-2100",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "OR": [
+    {
+      "name": "Multnomah County DHS Portland Office",
+      "address": "1411 SW Morrison St, Portland, OR 97205",
+      "phone": "(503) 674-1300",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Lane County DHS Eugene Office",
+      "address": "3377 E Amazon Dr, Eugene, OR 97405",
+      "phone": "(541) 686-7700",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Washington County DHS Hillsboro Office",
+      "address": "5240 NE Elam Young Pkwy, Hillsboro, OR 97124",
+      "phone": "(503) 693-4000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "PA": [
+    {
+      "name": "Philadelphia County DHS SNAP Center",
+      "address": "1400 N 45th St, Philadelphia, PA 19131",
+      "phone": "(215) 560-7226",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Allegheny County DHS Pittsburgh",
+      "address": "One Smithfield St, Pittsburgh, PA 15222",
+      "phone": "(412) 350-5701",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Delaware County Assistance Office",
+      "address": "20 S 69th St, Upper Darby, PA 19082",
+      "phone": "(610) 713-2000",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    }
+  ],
+  "RI": [
+    {
+      "name": "Providence DHS Office",
+      "address": "206 Elmwood Ave, Providence, RI 02907",
+      "phone": "(401) 462-5300",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Cranston DHS Pontiac Office",
+      "address": "600 New London Ave, Cranston, RI 02920",
+      "phone": "(401) 462-6800",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Woonsocket DHS Office",
+      "address": "262 Clinton St, Woonsocket, RI 02895",
+      "phone": "(401) 762-6900",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    }
+  ],
+  "SC": [
+    {
+      "name": "Richland County DSS Columbia Office",
+      "address": "3220 Two Notch Rd, Columbia, SC 29204",
+      "phone": "(803) 898-7601",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Greenville County DSS Office",
+      "address": "100 Howe Ave Ste 110, Greenville, SC 29601",
+      "phone": "(864) 467-7900",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    },
+    {
+      "name": "Charleston County DSS Office",
+      "address": "3613 Meeting St Rd, North Charleston, SC 29405",
+      "phone": "(843) 953-0100",
+      "hours": "Mon-Fri 8:30 AM - 5:00 PM"
+    }
+  ],
+  "SD": [
+    {
+      "name": "Minnehaha County DSS Sioux Falls",
+      "address": "811 E 10th St, Sioux Falls, SD 57103",
+      "phone": "(605) 367-4210",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Pennington County DSS Rapid City",
+      "address": "130 Knollwood Dr, Rapid City, SD 57701",
+      "phone": "(605) 394-2296",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Brown County DSS Aberdeen Office",
+      "address": "25 Market St, Aberdeen, SD 57401",
+      "phone": "(605) 626-2320",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "TN": [
+    {
+      "name": "Shelby County DHS Memphis Office",
+      "address": "1135 Richmond Ave, Memphis, TN 38106",
+      "phone": "(901) 213-1400",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Davidson County DHS Nashville Office",
+      "address": "400 Deaderick St, Nashville, TN 37243",
+      "phone": "(615) 313-5300",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Knox County DHS Knoxville Office",
+      "address": "4626 Deane Hill Dr, Knoxville, TN 37919",
+      "phone": "(865) 594-0900",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "TX": [
+    {
+      "name": "Harris County HHS SNAP Office Houston",
+      "address": "1504 Ruthby St, Houston, TX 77019",
+      "phone": "(713) 767-2000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Dallas County HHS SNAP Office",
+      "address": "2121 Main St, Dallas, TX 75201",
+      "phone": "(214) 276-8000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Bexar County HHS SNAP Office San Antonio",
+      "address": "1139 E Commerce St, San Antonio, TX 78205",
+      "phone": "(210) 248-6000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "UT": [
+    {
+      "name": "Salt Lake County DWS Office",
+      "address": "5 E 500 S, Salt Lake City, UT 84111",
+      "phone": "(801) 526-4400",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    },
+    {
+      "name": "Utah County DWS Provo Office",
+      "address": "1550 N Freedom Blvd, Provo, UT 84604",
+      "phone": "(801) 373-5100",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    },
+    {
+      "name": "Davis County DWS Farmington Office",
+      "address": "130 E Center St, Farmington, UT 84025",
+      "phone": "(801) 447-5300",
+      "hours": "Mon-Fri 7:00 AM - 6:00 PM"
+    }
+  ],
+  "VT": [
+    {
+      "name": "Chittenden County DCF Burlington Office",
+      "address": "590 Foster Ave, Burlington, VT 05408",
+      "phone": "(802) 863-7389",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    },
+    {
+      "name": "Rutland County DCF Office",
+      "address": "200 Asa Bloomer Bldg, Rutland, VT 05701",
+      "phone": "(802) 786-5000",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    },
+    {
+      "name": "Windham County DCF Brattleboro Office",
+      "address": "232 Main St, Brattleboro, VT 05301",
+      "phone": "(802) 257-2800",
+      "hours": "Mon-Fri 7:45 AM - 4:30 PM"
+    }
+  ],
+  "VA": [
+    {
+      "name": "Fairfax County DSS Office",
+      "address": "12011 Government Center Pkwy, Fairfax, VA 22035",
+      "phone": "(703) 324-7500",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Virginia Beach DSS Office",
+      "address": "3432 Virginia Beach Blvd, Virginia Beach, VA 23452",
+      "phone": "(757) 385-3200",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Richmond City DSS Office",
+      "address": "900 E Marshall St, Richmond, VA 23219",
+      "phone": "(804) 646-7600",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "WA": [
+    {
+      "name": "King County DSHS Community Service Office Seattle",
+      "address": "2505 2nd Ave Ste 100, Seattle, WA 98121",
+      "phone": "(206) 341-7600",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Pierce County DSHS Tacoma Office",
+      "address": "1305 Tacoma Ave S, Tacoma, WA 98402",
+      "phone": "(253) 593-7300",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Spokane County DSHS Office",
+      "address": "1313 N Washington St, Spokane, WA 99201",
+      "phone": "(509) 358-2000",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "WV": [
+    {
+      "name": "Kanawha County DHHR Charleston Office",
+      "address": "350 Columbia Ave, Charleston, WV 25302",
+      "phone": "(304) 558-0684",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Cabell County DHHR Huntington Office",
+      "address": "703 7th Ave, Huntington, WV 25701",
+      "phone": "(304) 522-3327",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    },
+    {
+      "name": "Monongalia County DHHR Morgantown Office",
+      "address": "49 Donley St, Morgantown, WV 26501",
+      "phone": "(304) 285-3500",
+      "hours": "Mon-Fri 8:30 AM - 4:30 PM"
+    }
+  ],
+  "WI": [
+    {
+      "name": "Milwaukee County DHHS Benefits Office",
+      "address": "1220 W Vliet St, Milwaukee, WI 53205",
+      "phone": "(414) 289-5600",
+      "hours": "Mon-Fri 8:00 AM - 4:00 PM"
+    },
+    {
+      "name": "Dane County DHS Madison Office",
+      "address": "1202 Northport Dr, Madison, WI 53704",
+      "phone": "(608) 261-5678",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    },
+    {
+      "name": "Waukesha County DHS Office",
+      "address": "514 Riverview Ave, Waukesha, WI 53188",
+      "phone": "(262) 548-7700",
+      "hours": "Mon-Fri 8:00 AM - 4:30 PM"
+    }
+  ],
+  "WY": [
+    {
+      "name": "Laramie County DFS Cheyenne Office",
+      "address": "320 W 25th St, Cheyenne, WY 82001",
+      "phone": "(307) 633-4200",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Natrona County DFS Casper Office",
+      "address": "851 Werner Ct, Casper, WY 82601",
+      "phone": "(307) 235-5400",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    },
+    {
+      "name": "Campbell County DFS Gillette Office",
+      "address": "317 S Gillette Ave, Gillette, WY 82716",
+      "phone": "(307) 682-1740",
+      "hours": "Mon-Fri 8:00 AM - 5:00 PM"
+    }
+  ],
+  "DC": [
+    {
+      "name": "DC DHS Economic Security Administration NW",
+      "address": "645 H St NE, Washington, DC 20002",
+      "phone": "(202) 671-4200",
+      "hours": "Mon-Fri 8:00 AM - 4:45 PM"
+    },
+    {
+      "name": "DC DHS ESA SW Service Center",
+      "address": "4001 South Capitol St SW, Washington, DC 20032",
+      "phone": "(202) 645-4614",
+      "hours": "Mon-Fri 8:00 AM - 4:45 PM"
+    },
+    {
+      "name": "DC DHS ESA Southeast Center",
+      "address": "1401 Brentwood Pkwy NE, Washington, DC 20018",
+      "phone": "(202) 576-8100",
+      "hours": "Mon-Fri 8:00 AM - 4:45 PM"
+    }
+  ]
+}
